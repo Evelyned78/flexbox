@@ -1,0 +1,144 @@
+#lapinou {
+  border: 2px solid blue;
+  margin: 20px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  align-items: center;
+}
+#photo {
+  border: 2px solid pink;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+}
+#phenix-2 {
+  width: 60px;
+}
+#hamster {
+  border: 2px solid pink;
+  display: flex;
+  justify-content: space-between;
+  height: 150px;
+  align-items: flex-start;
+}
+.hamsters {
+  background-color: red;
+  color: white;
+  padding: 20px;
+}
+#bas {
+  align-self: flex-end;
+}
+.senteur {
+  border: 5px solid rgb(150, 42, 223);
+  padding: 20px;
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  font-size: 25px;
+}
+.bougie {
+  background-color: rgb(0, 109, 128);
+  color: white;
+  width: 120x;
+  height: 80px;
+  align-content: center;
+  text-align: center;
+  margin: 5px;
+  padding: 25px;
+}
+#seigle {
+  justify-content: space-around;
+}
+#complet {
+  justify-content: space-between;
+}
+
+#bio {
+  justify-content: space-between;
+}
+.farine {
+  border: 5px solid rgb(30, 180, 55);
+  padding: 1px;
+  margin: 0px;
+  display: flex;
+  color: white;
+  background-color: green;
+  justify-content: center;
+}
+
+.levure {
+  padding-top: 10px;
+  padding-left: 18px;
+  padding-right: 18px;
+  background-color: violet;
+  gap: 50px;
+  height: 80px;
+  text-align: center;
+  align-content: center;
+  color: white;
+}
+.levure-2 {
+  margin-top: 0;
+}
+#vanille {
+  background-color: orange;
+  display: flex;
+  align-content: center;
+  justify-content: right;
+  gap: 20px;
+  font-size: 15px;
+  padding: 5px;
+}
+#grand-rose {
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  padding: 45px;
+  padding-top: 35px;
+  padding-bottom: 30px;
+}
+#violet {
+  background-color: white;
+  align-items: center;
+  display: flex;
+  padding-bottom: 80px;
+  padding-left: 25px;
+  padding-right: 25px;
+  gap: 20px;
+}
+#chocolat {
+  background-color: green;
+  border-color: grey;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+.fraise {
+  border: 2px solid white;
+  display: flex;
+  gap: 18px;
+  background-color: grey;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.fleur {
+  color: black;
+  display: flex;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: yellow;
+}
+.vanille-bourbon {
+  background-color: white;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
